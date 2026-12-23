@@ -6,7 +6,6 @@ Install Remote SSH extension
 SSH Config File
 notepad $HOME\.ssh\config
 
-
 Host gcp-tick-data
     HostName 34.56.117.16
     User infinix
